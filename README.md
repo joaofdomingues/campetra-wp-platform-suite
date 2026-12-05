@@ -1,9 +1,9 @@
-﻿# CAMPETRA WP Platform Suite â€” Tema Filho, CPT, Leads & SeguranÃ§a
+# CAMPETRA WP Platform Suite - Tema Filho, CPT, Leads & Seguranca
 
-SoluÃ§Ã£o modular construÃ­da sobre **WordPress** e **Hello Elementor** com captura assÃ­ncrona de pedidos via AJAX, persistÃªncia em tabela MySQL prÃ³pria (`$wpdb`), exportaÃ§Ã£o CSV, disparo do hook `campetra_lead_created` e *hardening* base via `mu-plugins`.
+Solucao modular construida sobre **WordPress** e **Hello Elementor** com captura assincrona de pedidos via AJAX, validacao e nonces, persistencia em tabela MySQL propria ($wpdb), exportacao CSV, disparo do hook campetra_lead_created e hardening base via mu-plugins.
 
 ## Estrutura
 
-- `plugins/campetra-catalog-leads/` â€” FormulÃ¡rio AJAX `[campetra_quote_form]`, tabela MySQL, gestÃ£o no WP Admin e exportaÃ§Ã£o `.csv`.
-- `themes/campetra-child-theme/` â€” PersonalizaÃ§Ãµes sobre *Hello Elementor* (quando presente).
-- `mu-plugins/campetra-hardening.php` â€” Bloqueio de ediÃ§Ã£o de ficheiros no painel e desativaÃ§Ã£o de XML-RPC.
+- plugins/campetra-catalog-leads/ - Formulario AJAX [campetra_quote_form], tabela MySQL, gestao no WP Admin e exportacao .csv.
+- 	hemes/campetra-child-theme/ - Personalizacoes sobre Hello Elementor (quando presente).
+- mu-plugins/campetra-hardening.php - Bloqueio de edicao de ficheiros no painel e desativacao de XML-RPC.
